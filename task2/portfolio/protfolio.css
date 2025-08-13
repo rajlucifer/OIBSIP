@@ -1,0 +1,414 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    scroll-behavior: smooth;
+}
+#wrapper{
+    height:100vh;
+     
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+.container{
+    width: 1200px;
+    margin:0 auto;
+}
+.navbar{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+
+}
+.logo{
+    display: flex;
+    align-items: baseline;
+    
+}
+.logo-image{
+    width:90px;
+}
+.nav-items{
+    display: flex;
+    gap:2rem;
+    
+    
+}
+.logo-text{
+    font-family:BIZ UDGothic;
+    font-size: 27px;
+    transform: translateY(-10px);
+
+}
+a{
+     
+    font-size: 20px;
+    color:black;
+    text-decoration:none;
+    font-family:Bahnschrift;
+     
+}
+.nav-items div:hover{
+    transition: 0.9s ;
+    font-weight: bold;
+     
+     
+}
+.hero-section{
+    display: flex;
+    padding-top:100px;
+    position:relative;
+}
+.section-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:2rem;
+
+}
+.section-heading{
+    font-family:sans-serif;;
+    font-size:52px;
+    color:cornflowerblue;
+   
+
+}
+.section-subheading{
+    font-family:Gothic;
+    font-size:55px;
+    color:cornflowerblue;
+    font-weight:bold;
+}
+.section-description{
+    font-family: "Courier New", Courier, monospace;
+    font-size:20px;
+}
+
+
+.person{
+    
+    width:500px;
+    border-radius: 7px;
+    overflow: hidden;
+    
+     
+}
+.person img{
+    height:100%;
+    width:100%;
+    
+     
+}
+.zoom{
+    animation-name: zoom;
+    animation-timing-function:ease-in;
+    animation-iteration-count: infinite;
+    animation-duration:2.7s;
+}
+.part{
+    font-family:Gothic;
+    font-size:52px;
+    color:blueviolet;
+
+}
+.button{
+    position:relative;
+    align-self: center;
+    border:2px solid black;
+    height:70px;
+    width:120px;
+    text-align: center;
+    overflow:hidden;
+    border-radius: 5px;
+    box-shadow: 3px 3px gray ;
+    background-color: red;
+    color:white;
+    cursor: pointer;
+
+
+    font-size: 20px;
+    
+   
+    transform:translateX(-280px);
+     
+     
+     
+
+}
+.loading{
+    position:absolute;
+    top:0;
+    bottom:0;
+    height:70px;
+    width:120px;
+    z-index:1;
+     
+
+}
+h3{
+    transform:translateY(20px);
+    position:relative;
+    z-index:2;
+}
+.button:hover .loading{
+    animation-name:loading;
+    animation-duration:3s;
+    animation-iteration-count:1;
+    animation-timing-function:ease;
+    
+    
+    
+}
+.button:hover{
+    filter:drop-shadow(0 0 6px rgb(77, 77, 77));
+}
+@keyframes loading{
+        from{
+            width:0%;
+            background-color:black;
+        }
+        to{
+            width:100%;
+            background-color:black;
+        }
+        
+}
+
+@keyframes zoom{
+    0%{
+        transform: scale(1);
+         
+    }
+    50%{
+        transform: scale(1.1);
+    }
+    100%{
+        transform:scale(1);
+    }
+    
+}
+.project-section{
+    width:1200px;
+    margin:0 auto;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+}
+.main-heading{
+    margin-top:20px;
+    text-align: center;
+    font-size:60px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-shadow: 2px 2px 2px black;
+}
+.project-container{
+    position:relative;
+    margin:0 auto;
+    height:520px;
+    width:1000px;
+    border:1px solid black;
+    margin-top:40px;
+    overflow:hidden;
+    border-radius:8px;
+}
+
+.project-card{
+    position:relative;
+    overflow:hidden;
+    height:520px;
+    width:1000px;
+}
+
+.card-info{
+    
+    position:relative;
+    top:30px;
+    display:flex;
+    flex-direction: column;
+    height:250px;
+    width:450px;
+    
+    overflow:hidden;
+    margin-top: 80px;
+    margin-left:67px;
+    z-index:2;
+
+}
+.card-right{
+    left:370px;
+}
+.project-card::after{
+    content:"";
+    position: absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    background-color:#1f1f1f9a;
+    z-index:1;
+
+}
+.project-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+     
+    background:linear-gradient(45deg,#6e4f819a,#4d5ae49a);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition:transform 0.4s ease ;
+    z-index:2;
+
+    
+}
+.project-card:hover::before{
+    transform: scaleX(1);
+}
+.project-skill{
+    display:flex;
+    margin:8px;
+    width:80%;
+    height:20%;
+    gap:5px;
+    
+
+}
+.project-image{
+    position:absolute;
+    height:100%;
+    width:100%;
+}
+.project-heading{
+    color:white;
+    font-size:37px;
+    margin-left:20px;
+
+}
+.project-subheading{
+    margin-top:10px;
+    color:azure;
+    margin-left:20px;
+    font-style: italic;
+     
+}
+.project-number{
+    position:absolute;
+    font-size:130px;
+    font-weight:800;
+    color:white;
+    z-index:2;
+    margin:20px;
+    opacity:0;
+
+}
+.number-right{
+    right:4px;
+
+}
+.button-box{
+    display:flex;
+    align-items:center;
+    bottom:1px;
+    gap:30px;
+    z-index:2;
+}
+.button-1{
+    transform: translate(12px,3px);
+}
+.icon{
+    font-size:50px;;
+}
+.icon:hover{
+    color:red;
+}
+.project-container:hover .project-number{
+    opacity:1;
+    filter:drop-shadow(2px 2px 3px gray);
+}
+.project-container:hover .card-info{
+    transform: scale(1.05);
+    transition:1s ease;
+}
+
+.skill-section{
+    width:1200px;
+    height:600px;
+    margin:0 auto;
+    margin-top: 100px;
+    display: flex;
+    overflow: hidden;
+    
+}
+.skill-left{
+    width:500px;
+    margin:12px;
+
+
+}
+.skill-heading{
+    font-size:80px;
+    color:rgb(229, 86, 20)
+}
+.skill-sub-heading{
+    font-size:20px;
+
+}
+.skill-right{
+    margin:12px;
+    width:40%;
+    height:300px;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap:3px;
+    
+     
+}
+.skillsLogo{
+    height:60px;
+    width:50px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    align-items: center;
+}
+input{
+    width:800px;
+    height: 50px;
+    background-color: rgb(196, 188, 188);
+    
+     
+}
+#message{
+    background-color:  rgb(196, 188, 188);
+}
+.cont-heading{
+    font-size:70px;
+    color:orchid;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.cont-subheading{
+    font-size:50px;
+    color:yellowgreen;
+}
+.button-2{
+   transform: translate(200px,20px);
+}
+ 
+
+.footer {
+    margin-top:30px;
+    width:100%;
+    height:60px;
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}

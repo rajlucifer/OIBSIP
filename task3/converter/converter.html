@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="converter.css">
+</head>
+<body>
+
+<div class="converter-card">
+    <h3>Temperature Converter</h3>
+
+    <div class="section">
+        <label for="tempInput">You Enter</label>
+        <input type="number" id="tempInput" placeholder="Enter temperature">
+        
+        <select id="unitSelect">
+            <option value="C">Celsius (°C)</option>
+            <option value="F">Fahrenheit (°F)</option>
+        </select>
+    </div>
+
+    <div class="section">
+        <label>You Get</label>
+        <div id="result">--</div>
+    </div>
+
+    <button id="convertBtn">Convert</button>
+</div>
+
+<script src="converter.js"></script>
+</body>
+</html>
